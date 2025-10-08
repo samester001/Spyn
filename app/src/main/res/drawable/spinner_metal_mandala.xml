@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp" android:height="200dp" android:viewportWidth="200" android:viewportHeight="200">
+    <!-- Metallic layered mandala using strokes and subtle alpha fills -->
+    <group android:pivotX="100" android:pivotY="100">
+        <path android:fillColor="#33000000" android:pathData="M100,10 a90,90 0 1 0 0,180 a90,90 0 1 0 0,-180 z"/>
+        <path android:strokeColor="@color/onSurfaceVariant" android:strokeWidth="2" android:fillColor="#00000000"
+            android:pathData="M100,28 a72,72 0 1 0 0,144 a72,72 0 1 0 0,-144 z"/>
+        <path android:strokeColor="@color/outline" android:strokeWidth="1" android:fillColor="#0FFFFFFF"
+            android:pathData="M100,46 a54,54 0 1 0 0,108 a54,54 0 1 0 0,-108 z"/>
+        <!-- Radial petals -->
+        <group android:name="petals" android:pivotX="100" android:pivotY="100">
+            <path android:fillColor="@color/surfaceElevated" android:fillAlpha="0.8"
+                android:pathData="M100,62 l8,28 -8,28 -8,-28 z"/>
+            <group android:rotation="30">
+                <path android:fillColor="@color/surfaceElevated" android:fillAlpha="0.6"
+                    android:pathData="M100,62 l8,28 -8,28 -8,-28 z"/>
+            </group>
+            <group android:rotation="60">
+                <path android:fillColor="@color/surfaceElevated" android:fillAlpha="0.6"
+                    android:pathData="M100,62 l8,28 -8,28 -8,-28 z"/>
+            </group>
+            <group android:rotation="90">
+                <path android:fillColor="@color/surfaceElevated" android:fillAlpha="0.6"
+                    android:pathData="M100,62 l8,28 -8,28 -8,-28 z"/>
+            </group>
+            <group android:rotation="120">
+                <path android:fillColor="@color/surfaceElevated" android:fillAlpha="0.6"
+                    android:pathData="M100,62 l8,28 -8,28 -8,-28 z"/>
+            </group>
+            <group android:rotation="150">
+                <path android:fillColor="@color/surfaceElevated" android:fillAlpha="0.6"
+                    android:pathData="M100,62 l8,28 -8,28 -8,-28 z"/>
+            </group>
+        </group>
+        <path android:fillColor="@color/onSurfaceVariant" android:fillAlpha="0.35" android:pathData="M100,86 a18,18 0 1 0 0,36 a18,18 0 1 0 0,-36 z"/>
+        <path android:fillColor="@color/onSurface" android:fillAlpha="0.55" android:pathData="M100,96 a8,8 0 1 0 0,16 a8,8 0 1 0 0,-16 z"/>
+    </group>
+</vector>
+

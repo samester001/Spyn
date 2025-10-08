@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp" android:height="200dp" android:viewportWidth="200" android:viewportHeight="200">
+    <!-- Stylized spiral galaxy disk with star clusters -->
+    <group android:pivotX="100" android:pivotY="100">
+        <!-- Outer diffuse halo -->
+        <path android:fillColor="#22000000" android:pathData="M100,12 a88,88 0 1 0 0,176 a88,88 0 1 0 0,-176 z"/>
+        <!-- Core glow -->
+        <path android:fillColor="@color/colorTertiary" android:fillAlpha="0.18" android:pathData="M100,44 a56,56 0 1 0 0,112 a56,56 0 1 0 0,-112 z"/>
+        <path android:fillColor="@color/colorSecondary" android:fillAlpha="0.10" android:pathData="M100,58 a42,42 0 1 0 0,84 a42,42 0 1 0 0,-84 z"/>
+        <path android:fillColor="@color/colorPrimary" android:fillAlpha="0.35" android:pathData="M100,72 a28,28 0 1 0 0,56 a28,28 0 1 0 0,-56 z"/>
+        <path android:fillColor="@color/colorSecondary" android:fillAlpha="0.65" android:pathData="M100,90 a10,10 0 1 0 0,20 a10,10 0 1 0 0,-20 z"/>
+        <!-- Spiral arms (simplified curves) -->
+        <path android:strokeColor="@color/colorTertiary" android:strokeWidth="2" android:strokeAlpha="0.55" android:fillColor="#00000000"
+            android:pathData="M54,116 C40,84 76,60 102,70 C132,82 150,58 144,44"/>
+        <path android:strokeColor="@color/colorSecondary" android:strokeWidth="2" android:strokeAlpha="0.4" android:fillColor="#00000000"
+            android:pathData="M58,80 C74,58 116,60 130,82 C142,100 160,106 170,96"/>
+        <!-- Stars / clusters -->
+        <path android:fillColor="@color/colorOnPrimary" android:fillAlpha="0.8" android:pathData="M86,64 a2,2 0 1 0 0,4 a2,2 0 1 0 0,-4 z"/>
+        <path android:fillColor="@color/colorOnPrimary" android:fillAlpha="0.7" android:pathData="M132,78 a2,2 0 1 0 0,4 a2,2 0 1 0 0,-4 z"/>
+        <path android:fillColor="@color/colorOnPrimary" android:fillAlpha="0.6" android:pathData="M118,128 a2,2 0 1 0 0,4 a2,2 0 1 0 0,-4 z"/>
+        <path android:fillColor="@color/colorOnPrimary" android:fillAlpha="0.5" android:pathData="M72,106 a2,2 0 1 0 0,4 a2,2 0 1 0 0,-4 z"/>
+    </group>
+</vector>
+

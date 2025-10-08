@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <!-- Radial soft plate to make spinner readable over gradients -->
+    <size android:width="200dp" android:height="200dp" />
+    <gradient
+        android:type="radial"
+        android:gradientRadius="140dp"
+        android:centerX="50%"
+        android:centerY="45%"
+        android:startColor="@color/surfaceElevated"
+        android:endColor="@color/surfaceVariant" />
+    <stroke android:width="1dp" android:color="@color/outline" />
+    <padding android:left="6dp" android:top="6dp" android:right="6dp" android:bottom="6dp" />
+</shape>
+

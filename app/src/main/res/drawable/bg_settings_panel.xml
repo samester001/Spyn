@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Subtle gradient background -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="135"
+                android:startColor="@color/surfaceVariant"
+                android:endColor="@color/surface"
+                android:centerColor="#F8FAFB" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+
+    <!-- Subtle border -->
+    <item>
+        <shape android:shape="rectangle">
+            <stroke
+                android:width="0.5dp"
+                android:color="@color/outline" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+
+    <!-- Inner glow effect -->
+    <item android:top="1dp" android:left="1dp" android:right="1dp" android:bottom="1dp">
+        <shape android:shape="rectangle">
+            <stroke
+                android:width="0.5dp"
+                android:color="#33FFFFFF" />
+            <corners android:radius="15.5dp" />
+        </shape>
+    </item>
+</layer-list>
+

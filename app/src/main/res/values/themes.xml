@@ -1,5 +1,97 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Base application theme with DayNight support -->
+    <style name="Theme.Spyn" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
 
-    <style name="Theme.Spyn" parent="android:Theme.Material.Light.NoActionBar" />
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryVariant">@color/colorSecondaryVariant</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+
+        <!-- Error color -->
+        <item name="colorError">@color/colorError</item>
+        <item name="colorOnError">@color/colorOnError</item>
+
+        <!-- Background colors -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnBackground">@color/colorOnBackground</item>
+        <item name="colorOnSurface">@color/onSurface</item>
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@color/colorPrimaryVariant</item>
+
+        <!-- Enable edge-to-edge display -->
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- Stub to avoid AAPT failure if any stale reference to @style/Widget remains -->
+    <style name="Widget"/>
+
+    <!-- Primary button style -->
+    <style name="SpynButton" parent="Widget.MaterialComponents.Button.UnelevatedButton">
+        <item name="android:textColor">@color/colorOnPrimary</item>
+        <item name="backgroundTint">@color/colorPrimary</item>
+        <item name="rippleColor">@color/ripple_primary</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:elevation">2dp</item>
+    </style>
+
+    <!-- Secondary button style -->
+    <style name="SpynButtonSecondary" parent="Widget.MaterialComponents.Button.UnelevatedButton">
+        <item name="android:textColor">@color/colorOnSecondary</item>
+        <item name="backgroundTint">@color/colorSecondary</item>
+        <item name="rippleColor">@color/ripple_secondary</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:elevation">2dp</item>
+    </style>
+
+    <!-- Outlined button style -->
+    <style name="SpynButtonOutlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="strokeColor">@color/colorPrimary</item>
+        <item name="rippleColor">@color/ripple_primary</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <!-- Icon button style -->
+    <style name="SpynButtonIcon" parent="Widget.MaterialComponents.Button.TextButton.Icon">
+        <item name="iconTint">@color/onSurface</item>
+        <item name="android:textColor">@color/onSurface</item>
+        <item name="rippleColor">@color/colorPrimary</item>
+    </style>
+
+    <!-- Card style -->
+    <style name="SpynCard" parent="Widget.MaterialComponents.CardView">
+        <item name="android:background">@drawable/card_elevated_ripple</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <!-- Settings panel style -->
+    <style name="SpynSettingsPanel">
+        <item name="android:background">@drawable/bg_settings_panel</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <!-- Legacy alias styles for backward compatibility (safe to remove later) -->
+    <style name="Widget.Spyn" parent="Theme.MaterialComponents.DayNight.NoActionBar"/>
+    <style name="Widget.Spyn.Button" parent="SpynButton"/>
+    <style name="Widget.Spyn.ButtonSecondary" parent="SpynButtonSecondary"/>
+    <style name="Widget.Spyn.ButtonOutlined" parent="SpynButtonOutlined"/>
+    <style name="Widget.Spyn.ButtonIcon" parent="SpynButtonIcon"/>
+    <style name="Widget.Spyn.Card" parent="SpynCard"/>
+    <style name="Widget.Spyn.SettingsPanel" parent="SpynSettingsPanel"/>
 </resources>

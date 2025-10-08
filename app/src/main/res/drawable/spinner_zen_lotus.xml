@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp" android:height="200dp" android:viewportWidth="200" android:viewportHeight="200">
+    <!-- Concentric petal-like rings -->
+    <group android:rotation="0" android:pivotX="100" android:pivotY="100">
+        <path android:fillColor="@color/colorPrimaryContainer" android:pathData="M100,20 C55,20 20,55 20,100 C20,145 55,180 100,180 C145,180 180,145 180,100 C180,55 145,20 100,20 Z M100,34 C137,34 166,63 166,100 C166,137 137,166 100,166 C63,166 34,137 34,100 C34,63 63,34 100,34 Z"/>
+        <path android:fillColor="@color/colorPrimary" android:fillAlpha="0.10" android:pathData="M100,46 a54,54 0 1 0 0,108 a54,54 0 1 0 0,-108 z"/>
+        <path android:fillColor="@color/colorSecondary" android:fillAlpha="0.15" android:pathData="M100,62 a38,38 0 1 0 0,76 a38,38 0 1 0 0,-76 z"/>
+        <path android:fillColor="@color/colorPrimary" android:fillAlpha="0.25" android:pathData="M100,78 a22,22 0 1 0 0,44 a22,22 0 1 0 0,-44 z"/>
+        <path android:fillColor="@color/colorSecondary" android:fillAlpha="0.6" android:pathData="M100,92 a8,8 0 1 0 0,16 a8,8 0 1 0 0,-16 z"/>
+    </group>
+</vector>
+

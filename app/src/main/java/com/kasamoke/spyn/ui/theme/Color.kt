@@ -1,11 +1,12 @@
 package com.kasamoke.spyn.ui.theme
 
-import androidx.compose.ui.graphics.Color
+/**
+ * Color placeholder file for Spyn app
+ * This app uses traditional Android Views with color resources
+ * defined in res/values/colors.xml instead of Compose colors
+ */
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
-
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+// This file is kept as a placeholder to prevent build errors
+// The actual colors are handled by:
+// - res/values/colors.xml (light theme colors)
+// - res/values-night/colors.xml (dark theme colors)

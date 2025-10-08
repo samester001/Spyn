@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Error state ripples -->
+    <item android:alpha="0.24" android:color="@color/colorError" android:state_pressed="true"/>
+    <item android:alpha="0.20" android:color="@color/colorError" android:state_focused="true"/>
+    <item android:alpha="0.16" android:color="@color/colorError" android:state_hovered="true"/>
+    <!-- Default error ripple -->
+    <item android:alpha="0.12" android:color="@color/colorError"/>
+</selector>
+

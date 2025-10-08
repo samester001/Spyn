@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Pressed / focused / hovered states use stronger accent -->
+    <item android:alpha="0.32" android:color="@color/colorPrimary" android:state_pressed="true"/>
+    <item android:alpha="0.28" android:color="@color/colorPrimary" android:state_focused="true"/>
+    <item android:alpha="0.24" android:color="@color/colorPrimary" android:state_hovered="true"/>
+    <!-- Default subtle ripple -->
+    <item android:alpha="0.16" android:color="@color/colorPrimary"/>
+</selector>
+

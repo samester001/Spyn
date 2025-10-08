@@ -1,10 +1,50 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#FF6200EE</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- Revamped Light Theme Palette -->
+    <!-- Brand / Primary Spectrum -->
+    <color name="colorPrimary">#0F7A56</color> <!-- Deep emerald -->
+    <color name="colorPrimaryVariant">#0B5A3F</color>
+    <color name="colorPrimaryContainer">#C6EEDC</color>
+    <color name="colorOnPrimary">#FFFFFFFF</color>
+    <color name="colorOnPrimaryContainer">#062E20</color>
+
+    <!-- Secondary / Accent -->
+    <color name="colorSecondary">#00BFA5</color> <!-- Teal accent -->
+    <color name="colorSecondaryVariant">#008E7C</color>
+    <color name="colorSecondaryContainer">#BBF3EA</color>
+    <color name="colorOnSecondary">#FFFFFFFF</color>
+    <color name="colorOnSecondaryContainer">#05302A</color>
+
+    <!-- Tertiary accent (optional) -->
+    <color name="colorTertiary">#7E57C2</color>
+    <color name="colorTertiaryContainer">#E5D9F7</color>
+    <color name="colorOnTertiary">#FFFFFFFF</color>
+
+    <!-- Neutrals / Surfaces -->
+    <color name="background">#F3F6F7</color> <!-- Soft cool gray -->
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surfaceVariant">#E2E8EC</color>
+    <color name="surfaceElevated">#FDFEFE</color>
+    <color name="onSurface">#192125</color>
+    <color name="onSurfaceVariant">#44545C</color>
+    <color name="outline">#B2C1C7</color>
+    <color name="colorOnBackground">#192125</color>
+
+    <!-- Error -->
+    <color name="colorError">#B3261E</color>
+    <color name="colorOnError">#FFFFFF</color>
+
+    <!-- Spinner Specific -->
+    <color name="spinner_primary">#0F7A56</color>
+    <color name="spinner_secondary">#34C759</color>
+    <color name="spinner_aura_color">#330F7A56</color> <!-- Semi-transparent brand -->
+    <color name="particle_glow">#26FFFFFF</color> <!-- Subtle white glow for light bg -->
+
+    <!-- Legacy accent mapping (for existing references) -->
+    <color name="accent">@color/colorSecondary</color>
+
+    <!-- Gradient Stops -->
+    <color name="gradient_top">#F5FAFB</color>
+    <color name="gradient_center">#F1F6F7</color>
+    <color name="gradient_bottom">#E5EEF0</color>
 </resources>

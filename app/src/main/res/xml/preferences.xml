@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Audio Settings Category -->
+    <PreferenceCategory
+        android:title="Audio"
+        android:key="audio_category">
+
+        <SwitchPreferenceCompat
+            android:key="switch_sound"
+            android:title="Sound Effects"
+            android:summary="Enable whoosh and chime sounds"
+            android:defaultValue="true"
+            android:icon="@drawable/ic_volume_up_24" />
+
+    </PreferenceCategory>
+
+    <!-- Feedback Settings Category -->
+    <PreferenceCategory
+        android:title="Feedback"
+        android:key="feedback_category">
+
+        <SwitchPreferenceCompat
+            android:key="switch_haptics"
+            android:title="Haptic Feedback"
+            android:summary="Enable vibration on spin and stop"
+            android:defaultValue="true"
+            android:icon="@drawable/ic_vibration_24" />
+
+        <SwitchPreferenceCompat
+            android:key="switch_particles"
+            android:title="Particle Effects"
+            android:summary="Show trailing particle effects"
+            android:defaultValue="true"
+            android:icon="@drawable/ic_auto_awesome_24" />
+
+    </PreferenceCategory>
+
+    <!-- Appearance Settings Category -->
+    <PreferenceCategory
+        android:title="Appearance"
+        android:key="appearance_category">
+
+        <ListPreference
+            android:key="spinner_design"
+            android:title="Spinner Design"
+            android:summary="Choose your spinner style"
+            android:entries="@array/spinner_design_entries"
+            android:entryValues="@array/spinner_design_values"
+            android:defaultValue="ZenLotus"
+            android:icon="@drawable/ic_palette_24" />
+
+    </PreferenceCategory>
+
+    <!-- About Category -->
+    <PreferenceCategory
+        android:title="About"
+        android:key="about_category">
+
+        <Preference
+            android:key="test_haptics"
+            android:title="Test Haptic Feedback"
+            android:summary="Preview haptic patterns"
+            android:icon="@drawable/ic_touch_app_24" />
+
+        <Preference
+            android:key="app_version"
+            android:title="Version"
+            android:summary="Spyn 1.0.0"
+            android:selectable="false"
+            android:icon="@drawable/ic_info_24" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

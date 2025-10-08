@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Revamped Dark Theme Palette -->
+    <!-- Brand / Primary Spectrum -->
+    <color name="colorPrimary">#15C189</color> <!-- Vibrant emerald for dark -->
+    <color name="colorPrimaryVariant">#0C8A60</color>
+    <color name="colorPrimaryContainer">#073F2B</color>
+    <color name="colorOnPrimary">#042017</color>
+    <color name="colorOnPrimaryContainer">#A5F5D7</color>
+
+    <!-- Secondary / Accent -->
+    <color name="colorSecondary">#00D8C0</color>
+    <color name="colorSecondaryVariant">#00A896</color>
+    <color name="colorSecondaryContainer">#043834</color>
+    <color name="colorOnSecondary">#06211E</color>
+    <color name="colorOnSecondaryContainer">#9CF2E7</color>
+
+    <!-- Tertiary -->
+    <color name="colorTertiary">#B29AF5</color>
+    <color name="colorTertiaryContainer">#352B55</color>
+    <color name="colorOnTertiary">#211B35</color>
+
+    <!-- Neutrals / Surfaces -->
+    <color name="background">#0E1416</color>
+    <color name="surface">#131A1D</color>
+    <color name="surfaceVariant">#273136</color>
+    <color name="surfaceElevated">#1C2529</color>
+    <color name="onSurface">#E1E7E9</color>
+    <color name="onSurfaceVariant">#A4B4BB</color>
+    <color name="outline">#445359</color>
+    <color name="colorOnBackground">#E1E7E9</color>
+
+    <!-- Error -->
+    <color name="colorError">#F2B8B5</color>
+    <color name="colorOnError">#3B0907</color>
+
+    <!-- Spinner Specific -->
+    <color name="spinner_primary">#15C189</color>
+    <color name="spinner_secondary">#32E68F</color>
+    <color name="spinner_aura_color">#3315C189</color>
+    <color name="particle_glow">#33FFFFFF</color>
+
+    <!-- Legacy accent mapping -->
+    <color name="accent">@color/colorSecondary</color>
+
+    <!-- Gradient Stops -->
+    <color name="gradient_top">#141D20</color>
+    <color name="gradient_center">#10181A</color>
+    <color name="gradient_bottom">#0D1416</color>
+</resources>

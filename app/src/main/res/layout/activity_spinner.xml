@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app_gradient">
+
+    <!-- Aura / Glow backdrop (optional visibility) -->
+    <ImageView
+        android:id="@+id/auraView"
+        android:layout_width="260dp"
+        android:layout_height="260dp"
+        android:layout_gravity="center"
+        android:src="@drawable/ic_spinner_aura"
+        android:alpha="0.55"
+        android:contentDescription="@null" />
+
+    <!-- Elevated spinner container for better contrast -->
+    <FrameLayout
+        android:id="@+id/spinnerCard"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_gravity="center"
+        android:background="@drawable/bg_spinner_card"
+        android:elevation="8dp">
+
+        <ImageView
+            android:id="@+id/spinnerImageView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_gravity="center"
+            android:padding="12dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="@string/spinner_description"
+            android:src="@drawable/spinner_zen_lotus" />
+    </FrameLayout>
+
+    <!-- Particle overlay view for trail effects -->
+    <com.kasamoke.spyn.ParticleView
+        android:id="@+id/particleView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center" />
+
+    <!-- Settings button positioned at top-right -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/settingsButton"
+        style="@style/SpynButtonIcon"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="16dp"
+        android:contentDescription="@string/settings_description"
+        app:icon="@drawable/ic_settings_24"
+        app:iconTint="@color/onSurface"
+        app:rippleColor="@color/colorSecondary"
+        android:backgroundTint="@color/surfaceElevated" />
+
+</FrameLayout>

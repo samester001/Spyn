@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Dark theme overrides -->
+    <style name="Theme.Spyn" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Status bar adjustments for dark theme -->
+        <item name="android:windowLightStatusBar" tools:targetApi="23">false</item>
+        <item name="android:statusBarColor" tools:targetApi="21">@color/background</item>
+
+        <!-- Ensure proper contrast in dark mode -->
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
+    </style>
+</resources>
+

@@ -1,3 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Spyn</string>
+    <string name="settings_title">Settings</string>
+    <string name="spinner_description">Spinner wheel</string>
+    <string name="settings_description">Settings</string>
+
+    <!-- Spinner Design Options -->
+    <string-array name="spinner_design_entries">
+        <item>Zen Lotus</item>
+        <item>Metal Mandala</item>
+        <item>Galaxy Disk</item>
+    </string-array>
+
+    <string-array name="spinner_design_values">
+        <item>ZenLotus</item>
+        <item>MetalMandala</item>
+        <item>GalaxyDisk</item>
+    </string-array>
 </resources>
+
